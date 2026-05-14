@@ -1,0 +1,19 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Navy Blue Pique",
+            "price": 599,
+            "utsolgt": true,
+            "størrelser": [
+                "XS",
+                "S",
+                "M",
+                "L"
+            ],
+            "beskrivelse": "",
+            "materiale": "100% bomull",
+            "bilde": "bildet.jpg"
+        }
+    ]
+}
